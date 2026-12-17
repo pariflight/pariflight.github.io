@@ -4,40 +4,40 @@
  "formato": 1,
  "lotes": [
   {
-   "id": "2026-06-11-r9",
+   "id": "2026-06-11-r10",
    "ciclo": "AIRAC 1/2026",
    "vigencia": "2026-06-11",
-   "rev": 9,
-   "huella": "c0cabe189e0fbee83f9a714a0547cab3768fc49428c6284c284f19e6619f23f7",
-   "publicado": "2026-12-17T00:33:22.954Z",
+   "rev": 10,
+   "huella": "581f3384d5e2f5fa93a5c62b9bf7434df5d31f63cbf1f919939612e2bca4f41d",
+   "publicado": "2026-12-17T01:45:37.237Z",
    "archivos": {
     "ficha": {
-     "f": "2026-06-11-r9/ficha.json",
-     "sha256": "ec1406cff619b96ab30a00eae1fcd282fbd4af667d5d0242f00b8cbffa6bcad7",
-     "bytes": 224578
+     "f": "2026-06-11-r10/ficha.json",
+     "sha256": "25a533d2527b52618a6179588e7111d2ad8ec8b5285ee9aa73670014bc7c1687",
+     "bytes": 225672
     },
     "ficha2": {
-     "f": "2026-06-11-r9/ficha2.json",
-     "sha256": "ee4f2ad3396cc7c0d0893f4676fcd682223e6866f9901afea3f3c352d8da2e96",
-     "bytes": 411676
+     "f": "2026-06-11-r10/ficha2.json",
+     "sha256": "8440a4d0c68ff8ef289cf4c10e59c527de799b0d3896d2992c369dd1615810f8",
+     "bytes": 414194
     },
     "frec": {
-     "f": "2026-06-11-r9/frec.json",
+     "f": "2026-06-11-r10/frec.json",
      "sha256": "5c5ca2cfd04c1ad520b7d72441bd893b0d314a6ba811654f71598e2089968c72",
      "bytes": 56700
     },
     "espacio": {
-     "f": "2026-06-11-r9/espacio.json",
+     "f": "2026-06-11-r10/espacio.json",
      "sha256": "3a151ec9b32ade2f0a13ed76bd83e8b2e727950e8b5ef915fb156a82db154cc7",
      "bytes": 385511
     },
     "oficinas": {
-     "f": "2026-06-11-r9/oficinas.json",
+     "f": "2026-06-11-r10/oficinas.json",
      "sha256": "65c88deb8caee769044ba251b0c610baad19739e4ac178951264e63092d24b10",
      "bytes": 16428
     }
    }
   }
  ],
- "actualizado": "2026-12-17T00:33:22.955Z"
+ "actualizado": "2026-12-17T01:45:37.238Z"
 }
