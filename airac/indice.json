@@ -1,88 +1,72 @@
 {
  "app": "PariFlight",
  "tipo": "airac",
- "formato": 1,
+ "formato": 2,
  "lotes": [
   {
-   "id": "2026-06-11-r11",
+   "id": "2026-06-11-r12",
    "ciclo": "AIRAC 1/2026",
    "vigencia": "2026-06-11",
-   "rev": 11,
-   "huella": "49005ae2704fc0584fae9b08bd5d70c7bf2636114ef3589a7484907c6cae39c4",
-   "publicado": "2026-12-25T20:21:39.832Z",
+   "rev": 12,
+   "huella": "fd89cc59ad5b20a6d5a1c5a575163f406ca6be6f86adfbf2f562b74614d55c4d",
+   "publicado": "2026-12-30T01:25:59.394Z",
+   "paises": [
+    "AR",
+    "BR"
+   ],
    "archivos": {
     "ficha": {
-     "f": "2026-06-11-r11/ficha.json",
+     "f": "2026-06-11-r12/ficha.json",
      "sha256": "38a577ba99e0398d784e3f9e54b3a224cdedec05486a7afc17b834d548f4a1bf",
      "bytes": 224124
     },
     "ficha2": {
-     "f": "2026-06-11-r11/ficha2.json",
-     "sha256": "3853f934513b720a177389406c7a37845c19472ecef8ce72c36703053633e937",
-     "bytes": 413699
+     "f": "2026-06-11-r12/ficha2.json",
+     "sha256": "a06aae7ea9f1239984a4eaaaf64e2ddc28373c80d6552ec8b7a5d90364d986bf",
+     "bytes": 413704
     },
     "frec": {
-     "f": "2026-06-11-r11/frec.json",
-     "sha256": "0dd3eba33ca823b163996143bd99c07ffd610871915d19ad5d1135a885f2dc91",
-     "bytes": 52023
+     "f": "2026-06-11-r12/frec.json",
+     "sha256": "34bd417046f93e4a1a7290cd601dcfbf2cfcdca360e708e99702c6d7b7858d41",
+     "bytes": 52589
     },
     "espacio": {
-     "f": "2026-06-11-r11/espacio.json",
-     "sha256": "5c0d63c705ac302e37eea706d32cdb77a785cff38ec1693ea21287c244e6869e",
-     "bytes": 364955
+     "f": "2026-06-11-r12/espacio.json",
+     "sha256": "5e78a23adb23f2393a45ab5519d50139444cedc87ec94e2e8849abd54b032763",
+     "bytes": 370763
     },
     "oficinas": {
-     "f": "2026-06-11-r11/oficinas.json",
+     "f": "2026-06-11-r12/oficinas.json",
      "sha256": "65c88deb8caee769044ba251b0c610baad19739e4ac178951264e63092d24b10",
      "bytes": 16428
     },
-    "fichaPY": {
-     "f": "2026-06-11-r11/fichaPY.json",
-     "sha256": "d4933ee27ee6355c6b3efb6fbe06774fa6d0bea7a0c89a94d1d2af2dc99cc261",
-     "bytes": 12406
-    },
-    "espacioPY": {
-     "f": "2026-06-11-r11/espacioPY.json",
-     "sha256": "77ee9440913347a57ea5e79ea253bf7224448641c08e6d9f216f9e78826c0436",
-     "bytes": 21430
-    },
-    "frecPY": {
-     "f": "2026-06-11-r11/frecPY.json",
-     "sha256": "9b5ed6b2cd08aac6483a3a02e538d81e68e09555c93d1da6e06624b32f23f3e2",
-     "bytes": 8336
-    },
     "fichaBR": {
-     "f": "2026-06-11-r11/fichaBR.json",
-     "sha256": "4c79cc2362a1107bbe4e8dac5001ea0136f88b00e17f74f6579a579eb256125c",
-     "bytes": 1561824
+     "f": "2026-06-11-r12/fichaBR.json",
+     "sha256": "f8ea709a3f72f39211e7e0c95817e58dc8dd28730e61b6c1bcd2c0ec0c6eb219",
+     "bytes": 1561882
     },
     "espacioBR": {
-     "f": "2026-06-11-r11/espacioBR.json",
-     "sha256": "f25047bba82574a7eab6b632ab35c24593000dbbe089ca7bbdc2f868b03140ed",
-     "bytes": 1318081
+     "f": "2026-06-11-r12/espacioBR.json",
+     "sha256": "5f9986229d28cf9b14db368a7552e36f5ba299f08e82e031113e0b3767321d14",
+     "bytes": 1319746
     },
     "frecBR": {
-     "f": "2026-06-11-r11/frecBR.json",
-     "sha256": "01dcf1b5d10deb20f8aa50fd82f94ff70f437e31641e427dcfb6cc21fa618a57",
+     "f": "2026-06-11-r12/frecBR.json",
+     "sha256": "fb091382fd46d179ee5597eb424672360eca036f390f341d72d11acc52e0af6e",
      "bytes": 448913
     },
     "areasBR": {
-     "f": "2026-06-11-r11/areasBR.json",
-     "sha256": "9ee04c5c3d63a11c3fd3866a982a0d10ca4ef963d82d51580681b855e4491efb",
-     "bytes": 344011
+     "f": "2026-06-11-r12/areasBR.json",
+     "sha256": "48b08d28b6f7ddd9a96a92f8b097830cda4185682fcf1a01ea79dc471fd5d641",
+     "bytes": 344068
     },
     "areasAR": {
-     "f": "2026-06-11-r11/areasAR.json",
+     "f": "2026-06-11-r12/areasAR.json",
      "sha256": "e1e62dd7afff7a3b157f0a19679498c0bc99f80a8b7289296b59dcc31db871bd",
      "bytes": 109950
-    },
-    "areasPY": {
-     "f": "2026-06-11-r11/areasPY.json",
-     "sha256": "1a9bc5364799c646b87af956b3eda4ceb8725d9aff05fa5a3687c4cfc441d92d",
-     "bytes": 6431
     }
    }
   }
  ],
- "actualizado": "2026-12-25T20:21:39.833Z"
+ "actualizado": "2026-12-30T01:25:59.396Z"
 }
