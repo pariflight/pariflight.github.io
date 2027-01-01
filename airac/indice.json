@@ -4,69 +4,69 @@
  "formato": 2,
  "lotes": [
   {
-   "id": "2026-06-11-r12",
+   "id": "2026-06-11-r13",
    "ciclo": "AIRAC 1/2026",
    "vigencia": "2026-06-11",
-   "rev": 12,
-   "huella": "fd89cc59ad5b20a6d5a1c5a575163f406ca6be6f86adfbf2f562b74614d55c4d",
-   "publicado": "2026-12-30T01:25:59.394Z",
+   "rev": 13,
+   "huella": "125ebd807ced0ccb0994f578981087c43bec0c0cd870736cdc12b330eed28049",
+   "publicado": "2027-01-01T21:01:48.293Z",
    "paises": [
     "AR",
     "BR"
    ],
    "archivos": {
     "ficha": {
-     "f": "2026-06-11-r12/ficha.json",
-     "sha256": "38a577ba99e0398d784e3f9e54b3a224cdedec05486a7afc17b834d548f4a1bf",
+     "f": "2026-06-11-r13/ficha.json",
+     "sha256": "a60d07a50c164081b5bb226f83e55dc81721c4e0b3d86a5d3dedf22f32345161",
      "bytes": 224124
     },
     "ficha2": {
-     "f": "2026-06-11-r12/ficha2.json",
-     "sha256": "a06aae7ea9f1239984a4eaaaf64e2ddc28373c80d6552ec8b7a5d90364d986bf",
-     "bytes": 413704
+     "f": "2026-06-11-r13/ficha2.json",
+     "sha256": "0bf7be75862c52f9c5ff43e6602f69994bfee73bdfb1e7c555fc046b19ea1725",
+     "bytes": 414064
     },
     "frec": {
-     "f": "2026-06-11-r12/frec.json",
-     "sha256": "34bd417046f93e4a1a7290cd601dcfbf2cfcdca360e708e99702c6d7b7858d41",
-     "bytes": 52589
+     "f": "2026-06-11-r13/frec.json",
+     "sha256": "3ab5504ab0c57b5781ea0fc7b0cfb64d969f69505fb59256e72c6cbd1d7c7530",
+     "bytes": 52705
     },
     "espacio": {
-     "f": "2026-06-11-r12/espacio.json",
-     "sha256": "5e78a23adb23f2393a45ab5519d50139444cedc87ec94e2e8849abd54b032763",
-     "bytes": 370763
+     "f": "2026-06-11-r13/espacio.json",
+     "sha256": "3553692b9150facb28f2cac0129c7e467654f7fb668afe4663277a2aa148545c",
+     "bytes": 370259
     },
     "oficinas": {
-     "f": "2026-06-11-r12/oficinas.json",
+     "f": "2026-06-11-r13/oficinas.json",
      "sha256": "65c88deb8caee769044ba251b0c610baad19739e4ac178951264e63092d24b10",
      "bytes": 16428
     },
     "fichaBR": {
-     "f": "2026-06-11-r12/fichaBR.json",
-     "sha256": "f8ea709a3f72f39211e7e0c95817e58dc8dd28730e61b6c1bcd2c0ec0c6eb219",
+     "f": "2026-06-11-r13/fichaBR.json",
+     "sha256": "fa6115bd6d7f8467b84168b478e7cd1e77130b66b9ce50784f95df06433bb6ed",
      "bytes": 1561882
     },
     "espacioBR": {
-     "f": "2026-06-11-r12/espacioBR.json",
-     "sha256": "5f9986229d28cf9b14db368a7552e36f5ba299f08e82e031113e0b3767321d14",
+     "f": "2026-06-11-r13/espacioBR.json",
+     "sha256": "41f2b53662a1c2faa7e7e7e46356b5e70945b4356208338e493f472ff62a7626",
      "bytes": 1319746
     },
     "frecBR": {
-     "f": "2026-06-11-r12/frecBR.json",
-     "sha256": "fb091382fd46d179ee5597eb424672360eca036f390f341d72d11acc52e0af6e",
+     "f": "2026-06-11-r13/frecBR.json",
+     "sha256": "dd89030e39f65cabbfc5ba09c10fdf6008aa1491e5c5b14967c3abf45eb5284b",
      "bytes": 448913
     },
     "areasBR": {
-     "f": "2026-06-11-r12/areasBR.json",
-     "sha256": "48b08d28b6f7ddd9a96a92f8b097830cda4185682fcf1a01ea79dc471fd5d641",
+     "f": "2026-06-11-r13/areasBR.json",
+     "sha256": "d64f3804199bc626db1f229d6491311f0b7047261792fcc793f3c52cb491c255",
      "bytes": 344068
     },
     "areasAR": {
-     "f": "2026-06-11-r12/areasAR.json",
-     "sha256": "e1e62dd7afff7a3b157f0a19679498c0bc99f80a8b7289296b59dcc31db871bd",
+     "f": "2026-06-11-r13/areasAR.json",
+     "sha256": "38c9bb84474dbdcdb769519732738f0db96602b7ecdc7b1289c39b5e51b27694",
      "bytes": 109950
     }
    }
   }
  ],
- "actualizado": "2026-12-30T01:25:59.396Z"
+ "actualizado": "2027-01-01T21:01:48.294Z"
 }
